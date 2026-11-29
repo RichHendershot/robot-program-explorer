@@ -1,0 +1,4 @@
+Fictional mixed-brand training project.
+Contains no customer files.
+Try searching CHECK_PART, DI[1, PART_COUNT or Training.
+Compiled samples are arbitrary bytes, not valid controller files.

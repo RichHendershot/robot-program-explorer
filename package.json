@@ -1,0 +1,22 @@
+{
+  "dependencies": {
+    "@codemirror/commands": "6.11.2",
+    "@codemirror/language": "6.13.1",
+    "@codemirror/search": "6.7.3",
+    "@codemirror/state": "6.7.6",
+    "@codemirror/view": "6.44.2",
+    "@lezer/highlight": "1.2.5",
+    "codemirror": "6.0.2",
+    "esbuild": "0.28.2"
+  },
+  "devDependencies": {
+    "fake-indexeddb": "6.2.8"
+  },
+  "name": "robot-program-explorer",
+  "version": "1.3.1",
+  "private": true,
+  "scripts": {
+    "build:editor": "esbuild editor-src/editor.js --bundle --format=esm --target=es2022 --minify --legal-comments=eof --outfile=dist/editor.bundle.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

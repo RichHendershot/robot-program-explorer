@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.zip
+.vercel/
+.openai/
+backups/
+reports/
+
+node_modules/
+
+.env
+.env.*

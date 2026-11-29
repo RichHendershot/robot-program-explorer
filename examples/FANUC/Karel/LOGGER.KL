@@ -1,0 +1,11 @@
+PROGRAM LOGGER
+-- Fictional source only
+VAR
+  count : INTEGER
+ROUTINE SAMPLE_LOG
+BEGIN
+  WRITE('Sample entry', CR)
+END SAMPLE_LOG
+BEGIN
+  SAMPLE_LOG()
+END LOGGER

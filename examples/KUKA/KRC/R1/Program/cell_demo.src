@@ -1,0 +1,10 @@
+DEF CELL_DEMO()
+  ; Fictional source for navigation only
+  DECL INT PART_COUNT
+  PART_COUNT = 0
+  ; TOOL_DEMO() in this comment is not a call
+  TOOL_DEMO()
+  PTP XP1 ; Fictional target, never execute
+  WAIT SEC 0.5
+  HALT
+END

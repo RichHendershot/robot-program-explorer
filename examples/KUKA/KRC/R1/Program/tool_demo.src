@@ -1,0 +1,5 @@
+DEF TOOL_DEMO()
+  ; Fictional example, no motion
+  WAIT SEC 0.1
+  HALT
+END
